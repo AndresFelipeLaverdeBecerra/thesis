@@ -1,0 +1,32 @@
+{
+  "status": "post_hoc_descriptive_internal_OOF",
+  "metrics": [
+    {
+      "entity": "CORE6",
+      "AUC": 0.7490817127347562,
+      "Brier": 0.08433476664271947,
+      "components": 6,
+      "genes": 6,
+      "relations": 0,
+      "lambda_ridge": 0.02
+    },
+    {
+      "entity": "MIXED11",
+      "AUC": 0.7641334470478047,
+      "Brier": 0.08182619915990698,
+      "components": 11,
+      "genes": 11,
+      "relations": 2,
+      "lambda_ridge": 0.02
+    },
+    {
+      "entity": "CLINICAL",
+      "AUC": 0.6507372854626333,
+      "Brier": 0.09025772688495065,
+      "components": 0,
+      "genes": 0,
+      "relations": 0,
+      "lambda_ridge": null
+    }
+  ]
+}
